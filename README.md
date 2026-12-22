@@ -11,7 +11,7 @@
 | ลำดับ | ชื่อ-นามสกุล | รหัสนิสิต | บทบาท Lab 03 | บทบาทเดิม Lab 02 | GitHub |
 |---:|---|---|---|---|---|
 | 1 | พิชยพล ชัยปัญหา | `6740202400` | PO (Product Owner) | Developer | @pichxyaponn |
-| 2 | ชายชาญ ใจใส่ | `6740200792` | SM (Scrum Master) | Developer | @tonhomfw-maker |
+| 2 | ชายชาญ ใจใส | `6740200792` | SM (Scrum Master) | Developer | @tonhomfw-maker |
 | 3 | เปรมศักดิ์ จงรุจิโรจน์ | `6740206724` | Dev (Developer) | Product Owner | _(รอยืนยัน)_ |
 | 4 | ณภัทร บุตรเพ็ง | `6740200925` | Dev (Developer) | Scrum Master | @Naphat-boot |
 
