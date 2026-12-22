@@ -11,30 +11,30 @@
 | ลำดับ | ชื่อ-นามสกุล | รหัสนิสิต | บทบาท Lab 03 | บทบาทเดิม Lab 02 | GitHub |
 |---:|---|---|---|---|---|
 | 1 | พิชยพล ชัยปัญหา | `6740202400` | PO (Product Owner) | Developer | @pichxyaponn |
-| 2 | ชายชาญ ใจใส่ | `6740200792` | SM (Scrum Master) | Developer | _(รอยืนยัน)_ |
+| 2 | ชายชาญ ใจใส่ | `6740200792` | SM (Scrum Master) | Developer | @tonhomfw-maker |
 | 3 | เปรมศักดิ์ จงรุจิโรจน์ | `6740206724` | Dev (Developer) | Product Owner | _(รอยืนยัน)_ |
 | 4 | ณภัทร บุตรเพ็ง | `6740200925` | Dev (Developer) | Scrum Master | @Naphat-boot |
 
-> หมายเหตุ: ชื่อบัญชี GitHub ของสมาชิกคนที่ 2–4 และบทบาท SM ของลำดับที่ 2 รอยืนยันก่อนเชิญเป็น Collaborator และมอบหมายงานครบทุกการ์ด
+> หมายเหตุ: ชื่อบัญชี GitHub ของลำดับที่ 3 (เปรมศักดิ์) ยังรออยู่ ส่วน `@Naphat-boot` ตอบรับ Collaborator แล้ว และ `@tonhomfw-maker` ส่งคำเชิญแล้ว (รอ Accept invitation)
 
 ## Sprint 1 Goal
 
-> เมื่อจบ Sprint ที่ 1 ระบบเช็คชื่อจะต้องสามารถให้อาจารย์เปิดรอบเช็คชื่อด้วยรหัส PIN 6 หลัก ให้นักศึกษากรอกรหัส PIN เพื่อเช็คชื่อ และให้อาจารย์ปิดรอบพร้อมรีเซ็ตรหัส PIN ได้ใช้งานจริง
+> เมื่อจบ Sprint ที่ 1 ระบบเช็คชื่อจะต้องสามารถให้อาจารย์สร้างรหัส PIN ประจำคาบ นักศึกษากรอกรหัสเพื่อเช็คชื่อ และอาจารย์ดูรายชื่อผู้เข้าเรียนเบื้องต้น
 
-## Product Backlog (ร่างจากกรณีศึกษาในสไลด์ Lab 03)
+## Product Backlog (ตาม Lab03เฉลย.docx)
 
-> ค่าแต้ม Story Points ด้านล่างเป็น **ร่างข้อเสนอแนะ (Draft)** สำหรับอ้างอิงเบื้องต้น สามารถปรับตามมติการโหวต Planning Poker จริงของกลุ่มหรืออัปเดตให้ตรงกับ User Stories จาก Lab 02 ได้ทันที
+> อ้างอิง User Stories, Story Points และ Sprint 1 จาก `Lab03เฉลย.docx` (แต้มโหวตปรับเป็น 4 คนให้ตรงขนาดกลุ่มหิวข้าว)
 
-| Issue | User Story | Story Points (Draft) | Status | Sprint |
+| Issue | User Story | Story Points | Status | Sprint |
 |---|---|---:|---|---|
-| #1 | อาจารย์สร้างรหัส PIN 6 หลักเปิดรอบเช็คชื่อ | 2 | In Progress | Sprint 1 |
-| #2 | นักศึกษากรอกรหัส PIN 6 หลักเพื่อเช็คชื่อ | 3 | To Do | Sprint 1 |
-| #3 | อาจารย์ปิดรอบเช็คชื่อและรีเซ็ตรหัส PIN | 2 | To Do | Sprint 1 |
-| #4 | อาจารย์ดูสรุปรายชื่อและส่งออกไฟล์ CSV | 5 | Backlog | Backlog |
-| #5 | นักศึกษาดูประวัติการเข้าเรียนของตนเอง | 2 | Backlog | Backlog |
+| #1 | อาจารย์สร้างรหัส PIN 6 หลักและตั้งเวลาถอยหลัง 15 นาที | 2 | In Progress | Sprint 1 |
+| #2 | นักศึกษากรอกรหัสนักศึกษาและรหัส PIN 6 หลักเพื่อบันทึกการเช็คชื่อ | 3 | To Do | Sprint 1 |
+| #3 | อาจารย์ดูตารางรายชื่อและยอดรวมผู้เข้าเรียนแบบเรียลไทม์ | 3 | To Do | Sprint 1 |
+| #4 | ระบบตัดสถานะเป็น "มาสาย (Late)" อัตโนมัติหากเช็คชื่อเกิน 15 นาที | 5 | Backlog | Backlog |
+| #5 | อาจารย์ส่งออก (Export) ข้อมูลการเข้าเรียนเป็นไฟล์ CSV | 5 | Backlog | Backlog |
 
-- **Total Backlog Size:** 14 Story Points
-- **Sprint 1 Planned Velocity:** 7 Story Points
+- **Total Backlog Size:** 18 Story Points
+- **Sprint 1 Planned Velocity:** 8 Story Points
 
 ## หมายเหตุโครงสร้างการจัดการโปรเจกต์ (Lab 03)
 
