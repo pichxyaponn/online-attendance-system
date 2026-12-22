@@ -13,7 +13,7 @@
 | 1 | พิชยพล ชัยปัญหา | `6740202400` | PO (Product Owner) | Developer | @pichxyaponn |
 | 2 | ชายชาญ ใจใส่ | `6740200792` | SM (Scrum Master) | Developer | _(รอยืนยัน)_ |
 | 3 | เปรมศักดิ์ จงรุจิโรจน์ | `6740206724` | Dev (Developer) | Product Owner | _(รอยืนยัน)_ |
-| 4 | ณภัทร บุตรเพ็ง | `6740200925` | Dev (Developer) | Scrum Master | _(รอยืนยัน)_ |
+| 4 | ณภัทร บุตรเพ็ง | `6740200925` | Dev (Developer) | Scrum Master | @Naphat-boot |
 
 > หมายเหตุ: ชื่อบัญชี GitHub ของสมาชิกคนที่ 2–4 และบทบาท SM ของลำดับที่ 2 รอยืนยันก่อนเชิญเป็น Collaborator และมอบหมายงานครบทุกการ์ด
 
