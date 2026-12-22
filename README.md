@@ -15,7 +15,7 @@
 | 3 | เปรมศักดิ์ จงรุจิโรจน์ | `6740206724` | Dev (Developer) | Product Owner | _(รอยืนยัน)_ |
 | 4 | ณภัทร บุตรเพ็ง | `6740200925` | Dev (Developer) | Scrum Master | @Naphat-boot |
 
-> หมายเหตุ: ชื่อบัญชี GitHub ของลำดับที่ 3 (เปรมศักดิ์) ยังรออยู่ ส่วน `@Naphat-boot` ตอบรับ Collaborator แล้ว และ `@tonhomfw-maker` ส่งคำเชิญแล้ว (รอ Accept invitation)
+> หมายเหตุ: `@pichxyaponn`, `@tonhomfw-maker` และ `@Naphat-boot` เข้าร่วม repo แล้ว ส่วนชื่อบัญชี GitHub ของลำดับที่ 3 (เปรมศักดิ์) ยังรอเพิ่มภายหลังเมื่อทราบ username
 
 ## Sprint 1 Goal
 
